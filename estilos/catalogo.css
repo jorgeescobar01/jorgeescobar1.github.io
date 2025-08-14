@@ -1,0 +1,151 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Tipografía y fondo */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #faf5f5;
+  color: #2a2a2a;
+  line-height: 1.6;
+}
+
+/* Encabezado */
+header {
+  background: linear-gradient(90deg, #7a0c0c, #d62828);
+  color: white;
+  padding: 15px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 0 4px 10px rgba(122, 12, 12, 0.4);
+}
+
+header h1 {
+  font-size: 1.8em;
+  margin-bottom: 5px;
+}
+
+header img {  
+  max-height: 50px;   /* modificar logo  */
+  margin-bottom: 10px;
+  float: left;        /* lo manda a la izquierda */
+}
+
+/* Menú */
+nav {
+  background: #a4161a;
+  width: 100%;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  flex-wrap: wrap;
+}
+
+nav ul li {
+  margin: 0 8px;
+}
+
+nav ul li a {
+  display: inline-block;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 10px 18px;
+  border-radius: 6px;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+nav ul li a:hover {
+  background: #e63946;
+  color: white;
+}
+
+/* Contenedor */
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* Tarjetas */
+.card {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+  margin: 15px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+}
+
+.card img {
+  width: 20%;          /* tamaño de todas las imagenes  */
+  display: block;
+}
+
+.card h3 {
+  background: #d62828;
+  color: white;
+  padding: 12px;
+  font-size: 1.1em;
+}
+
+.card p {
+  padding: 12px 15px;
+  font-size: 0.95em;
+}
+
+/* Botones */
+.btn-wsp {
+  display: inline-block;
+  background: #d62828;
+  color: white;
+  text-decoration: none;
+  padding: 10px 16px;
+  font-weight: bold;
+  border-radius: 6px;
+  margin: 10px 15px 15px;
+  text-align: center;
+  min-width: 150px; /* Evita que se achique demasiado */
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.btn-wsp:hover {
+  background: #a4161a;
+  transform: scale(1.03); /* Ligero zoom pero no rompe */
+}
+
+/* Footer */
+footer {
+  background: #7a0c0c;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+  nav ul li {
+    margin: 6px 0;
+  }
+}
+
+
+
+
